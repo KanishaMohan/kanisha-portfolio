@@ -24,13 +24,19 @@ export default function Navbar() {
   }, []);
 
   const handleNavClick = (href) => {
-    setIsMobileMenuOpen(false);
-    const element = document.querySelector(href);
-    if (element) {
-      element.scrollIntoView({ behavior: 'smooth' });
-    }
-  };
+  setIsMobileMenuOpen(false);
 
+  setTimeout(() => {
+    const element = document.querySelector(href);
+
+    if (element) {
+      element.scrollIntoView({
+        behavior: 'smooth',
+        block: 'start',
+      });
+    }
+  }, 300);
+};
   return (
     <motion.nav
       initial={{ y: -100 }}

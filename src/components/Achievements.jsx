@@ -34,7 +34,7 @@ const achievements = [
 
 export default function Achievements() {
   return (
-    <section id="achievements" className="py-20 px-4">
+    <section id="achievements" className="scroll-mt-24 py-20 px-4">
       <div className="max-w-6xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
